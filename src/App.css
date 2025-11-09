@@ -1,0 +1,41 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100vw;
+  background: white;
+  color: black;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 18rem;
+  margin: 20px;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+.card-body {
+  padding: 0 20px 20px 20px;
+}
+
+.card-title {
+  font-size: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+
+}
+
+.card-btn {
+  display: flex;
+  width: 100px;
+  height: 30px;
+  justify-content: center;
+  vertical-align: center;
+  margin-top: 20px;
+  border-radius: 5px;
+  background: #0F7FFA;
+  color: white;
+}
